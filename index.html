@@ -1,15 +1,15 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BriefReady AI — Project review</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#172f2b;font:15px/1.5 system-ui,sans-serif}main,header,footer{max-width:1280px;margin:auto;padding:0 4vw}header,footer,.row,.spread,.logo,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread,header,footer{justify-content:space-between}header{min-height:78px;border-bottom:1px solid #dadfd7}footer{padding-block:26px;color:#586863;font-size:13px}.logo{font-size:21px;letter-spacing:-1px;font-weight:750}.logo svg{width:36px}.tiny,small{font-size:12px;letter-spacing:.02em;color:#536a61}button,textarea,input,select{font:inherit;color:inherit}button,select{cursor:pointer;background:white;border:1px solid #d5ded8;border-radius:9px;font-weight:600;font-size:13px;padding:9px 13px}button:hover{box-shadow:0 2px 8px #153c301a;border-color:#2e7660}button:disabled{opacity:.55;cursor:default}.go,.active{background:#145444;border-color:#145444;color:white}.go{font-size:15px;padding:12px 20px}.hero{padding:36px 0 24px}.hero p,p{margin:6px 0 14px;color:#546962}h1,h2,h3{margin:0;line-height:1.16}h1{font:normal clamp(35px,4.5vw,62px)/1.09 Georgia,serif;letter-spacing:-.045em}em{color:#267759}h2{font-size:19px;letter-spacing:-.5px}h3{font-size:15px}.label{font:bold 11px/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#4a685e;margin-bottom:10px}.layout{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);gap:22px;align-items:start}.panel{background:white;border:1px solid #dfe4db;border-radius:18px;padding:23px;box-shadow:0 4px 12px #21382505;margin-bottom:16px}.dark{background:#123e34;color:white;border:none;position:relative;overflow:hidden}.dark p,.dark small,.dark .label{color:#c9e4d9}.dark strong{font:48px Georgia;color:#e1fa9b}.dark svg{width:99px}.dark .spread{flex-wrap:nowrap}.examples{margin:16px 0 12px;gap:6px}.examples button{font-size:12px;padding:6px 9px;border-radius:30px;background:#f5f7f2}textarea{display:block;width:100%;resize:vertical;min-height:165px;padding:15px;border:1px solid #ccd7cf;background:#fcfcf9;border-radius:12px;line-height:1.65;margin-bottom:9px}textarea:focus,button:focus-visible,input:focus,select:focus{outline:3px solid #76bca4;outline-offset:2px}.block{padding:16px 0;border-top:1px solid #e2e9e3}.block:last-child{padding-bottom:0}.pill{font-size:12px;border-radius:6px;padding:4px 8px;background:#edf0ee;color:#485a53;font-weight:600}.Confirmed{background:#daf3e6;color:#136046}.Unclear{background:#fff1d4;color:#88510a}.Reviewed{color:#4640a2;background:#eceaff}.quote{text-align:left;font-size:14px;display:block;border:0;background:#f3f6f0;margin:6px 0;padding:7px 10px;font-weight:450;overflow-wrap:anywhere}.quote:hover{background:#e5f3b4}.bar{height:5px;border-radius:3px;background:#42655a;overflow:hidden;margin:10px 0}.bar div{height:100%;background:#d7ff87}nav{margin-bottom:18px;gap:6px}nav button{flex:auto}small{display:block}summary{cursor:pointer;color:#286751;font-size:13px;font-weight:600;margin:8px 0}input[type=text]{border:1px solid #bdcec3;border-radius:7px;padding:9px;width:100%}label{display:block;font-size:13px;margin:9px 0}#writing{min-height:350px}#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#133d34;color:white;padding:12px 22px;border-radius:10px;max-width:95%;z-index:8}#toast:empty{display:none}.hold{position:sticky;top:12px}.warn{background:#fff3d9;padding:11px;border-radius:9px;color:#704708;font-size:13px;margin:10px 0}.muted{font-size:13px;color:#5b7068}.split{margin:16px 0}.sub{font-size:13px;color:#d2f89b}.links{border:0;background:transparent;padding:6px;color:#27644f}.num{font-variant-numeric:tabular-nums}.about{max-width:530px;width:92%;border:0;border-radius:16px;color:inherit;padding:26px}.about::backdrop{background:#0e302971}.ask{padding:14px 0;border-bottom:1px solid #dee6e0;overflow-wrap:anywhere}.ask b{font:italic 22px Georgia;color:#33725a;margin-right:9px}#empty{padding:22px 0}.hero small{margin-top:10px}#dirty:empty{display:none}@media(max-width:820px){.layout{display:block}.hold{position:static}.panel{padding:18px}header{min-height:68px}.hero{padding:23px 0 14px}.hero p{font-size:14px}header small{display:none}.examples button{font-size:11px}.dark svg{width:75px}nav button{padding:9px 7px}#results{scroll-margin-top:8px}}@media print{header,.hero,.hold,footer,nav,button,#toast{display:none}.layout{display:block}.panel{border:none}body{background:white}#results{white-space:pre-wrap}}
-</style>
-<header><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#164e40"/><path d="M10 10H28M10 17H22M10 24H15" stroke="white" stroke-width="3"/><path d="M18 26L23 31L33 19" fill="none" stroke="#dcfa8a" stroke-width="3"/></svg>BriefReady AI</div><div class="row"><small>● &nbsp; Local processing</small><button id="guide">How it works</button><button id="reset">Clear</button></div></header>
-<main><div class="hero"><div class="label">Project workspace &nbsp; / &nbsp; 01</div><h1>From client message to <em>clear scope.</em></h1><p>Check the evidence, resolve open decisions and send a brief you can stand behind.</p></div>
-<div class="layout"><div class="hold"><section class="panel"><div class="spread"><h2>Client request</h2><button class="links" id="mask">Mask email & phone</button></div><div class="row examples"><small>Try</small><button data-example="0">Bakery</button><button data-example="1">Clear scope</button><button data-example="2">Conflicting dates</button></div>
+[hidden],#paper{display:none!important}.hero{position:relative;padding:27px 0 19px}.hero p{margin:10px 0 4px}.panel{padding:20px}.hold{position:static}body{background:radial-gradient(ellipse at 90% 0,#e3ecd9,transparent 42%),#f8f7f1}#source{min-height:127px;font-size:15px}.examples button.chosen{background:#e3f2c4;border-color:#b0cb83}.dark{background:radial-gradient(circle at 100% 20%,#296451,transparent 60%),#103a31}.dark .label{color:#d4f79c}.dark strong{font:600 18px system-ui}.dark summary{color:#d4f79c}.dark p{font-size:14px}.segments{display:flex;gap:5px;margin:13px 0}.segments i{height:7px;background:#43685e;border-radius:4px;flex:1}.segments .ok{background:#d4f79c}.dark .go{background:#d4f79c;color:#123e34;margin-top:6px}.filters{margin:13px 0;gap:6px}.filters button{font-size:12px;padding:6px 10px}.hit{display:flex;align-items:center;justify-content:space-between;gap:8px}.hit select{font-size:12px;max-width:42%;padding:6px}.hit button{flex:1}.choice{margin-top:10px;background:#f2f5ee;border-radius:9px;padding:12px}.block h3{font-size:16px}.block{padding:12px 0}nav{background:#f1f4ee;border-radius:12px;padding:5px}nav button{border:0;background:transparent}nav button.active{background:#164c3d}.links{font-size:12px}.badge{background:#edf4e4;color:#285f46;padding:4px 8px;border-radius:6px;font-size:12px}.actions{margin-top:12px}#tag{background:#ecf6dc}#sourceTitle{font-size:17px}.muted{overflow-wrap:anywhere}#source::selection{background:#dbf38b;color:#092d21}.mini{border-left:3px solid #b7d985;padding:9px 13px;background:#f3f8eb;margin-bottom:16px;font-size:13px}#source{font-family:Georgia,serif;font-size:17px;line-height:1.45}.panel{min-width:0}.hit button{min-width:0}#nav button{font-size:13px}#results{min-height:430px}@media(max-width:600px){.panel{padding:14px}#nav button{padding:8px 4px;font-size:12px}.hero h1{font-size:33px}#source{font-size:16px}.examples{margin:10px 0}.examples small{display:none}.dark p{margin:5px 0}.layout .panel{margin-bottom:12px}}@media print{body main,body header,body footer,body #toast{display:none!important}body #paper{display:block!important;white-space:pre-wrap;overflow-wrap:anywhere;font:12pt/1.55 Georgia;color:#123e34}#paper h1{font-size:27pt}#paper h2{break-after:avoid;margin:20px 0 10px}} </style>
+<header><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#164e40"/><path d="M10 10H28M10 17H22M10 24H15" stroke="white" stroke-width="3"/><path d="M18 26L23 31L33 19" fill="none" stroke="#dcfa8a" stroke-width="3"/></svg>BriefReady AI</div><div class="row"><small>● &nbsp; Local processing</small><button id="guide">How it works</button><button id="reset">Clear</button></div></header><section id="paper"></section>
+<main><div class="hero"><div class="label">Freelancer workspace &nbsp; / &nbsp; Project scoping</div><h1>From client message to <em>clear scope.</em></h1><p>Paste a request or explore a sample. Trace every finding, then edit your brief and copy the questions for your client.</p></div>
+<div class="layout"><div class="hold"><section class="panel"><div class="spread"><h2 id="sourceTitle">Client request</h2><button class="links" id="mask">Mask email & phone</button></div><div class="row examples"><small>Samples</small><button data-example="0">Bakery</button><button data-example="1">Clear scope</button><button data-example="2">Conflicting dates</button></div>
 <textarea id="source" aria-label="Original client request" maxlength="8000" placeholder="Paste an email, chat message or project request…"></textarea><div class="spread"><small id="length"></small><button id="run" class="go">Analyse request →</button></div><div class="warn" id="dirty" role="status"></div></section>
-<section id="score" class="panel dark"></section></div>
+<section id="score" class="panel dark"></section><div id="tagger" hidden><div class="panel"><details><summary>+ Capture a missed detail</summary><p class="muted">Select words in the request, then choose their category.</p><div class="row"><select id="category" aria-label="Evidence category"></select><button id="tag">Add selection</button></div></details></div></div></div>
 <section class="panel" id="results"><nav id="nav"></nav><div id="view"></div></section></div></main>
 <footer><span>BriefReady AI &nbsp; · &nbsp; Vikramaditya Kakumani</span><span>Rule-based review · No model calls · Cleared on reload</span></footer>
-<dialog class="about"><h2>How the review works</h2><p>Paste one English request and select Analyse. Select any quoted phrase to locate it in the client message. Confirm interpretations with the client before treating them as agreed.</p><p>Local rules recognise common web project phrases. They may miss wording or classify it incorrectly. Use Review to add a clarification or mark a field inapplicable. Clarifications stay separate from source evidence.</p><p>BriefScore measures checklist coverage. Scope, deadline and acceptance carry separate warnings. Masking covers common emails and phone numbers only. Check for any remaining sensitive information yourself.</p><p>Manual edits are saved for this tab. Copy or download before refreshing.</p><button class="go" onclick="this.closest('dialog').close()">Got it</button></dialog><div id="toast" role="status"></div>
+<dialog class="about"><h2>How the review works</h2><p>Paste one English request and select Analyse. Select any quoted phrase to locate it in the client message. Confirm interpretations with the client before treating them as agreed.</p><p>Local rules recognise common web project phrases. They may miss wording or classify it incorrectly. Use Review to add a clarification or mark a field inapplicable. Clarifications stay separate from source evidence.</p><p>BriefScore measures how much of the client request is specified. Expand the coverage panel to see the maths. Scope, deadline and acceptance carry separate warnings. Masking covers common emails and phone numbers only. Check for any remaining sensitive information yourself.</p><p>Manual edits are saved for this tab. Copy or download before refreshing.</p><button class="go" onclick="this.closest('dialog').close()">Got it</button></dialog><div id="toast" role="status"></div>
 <script>const fields=[
  ['Scope',3,'Which pages or screens are in scope, and what should we exclude?'],
  ['Features',3,'Which features must work at launch?'],
@@ -24,7 +24,7 @@
 ];
 const patterns=[
  /\b(?:(?:one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s*[- ]?\s*(?:pages?|screens?)|single[- ]page|landing page|one[- ]pager|(?:pages|screens)\s*(?:include|are|:)\s*[^.!?;\n]+|(?:only|exactly) [^.;!?\n]{2,65} pages?)\b/i,
- /\b(?:(?!(?:a|the|and|with|for|or|no|include|need|want|add|an|online) )[\w-]+ (?:page|form|gateway|integration|system|calendar|tracking|dashboard|support|search|catalogue|catalog|checkout|cart|booking|payments?|notifications?|management|filter|authentication|accounts?|buttons?|gallery)|contact form|payment gateway|work on mobile|mobile[- ]friendly|responsive|blog|gallery|checkout|login|log in|sign[- ]?up|search|filtering|payments?|booking|chatbot|analytics|SEO|dark mode|inventory|newsletter|wishlist|dashboard|WhatsApp|Stripe|PayPal|Razorpay|UPI|maps?|reviews?|testimonials?|API)\b/i,
+ /\b(?:(?!(?:a|the|and|with|for|or|no|include|need|want|add|an|online) )[\w-]+ (?:page|form|gateway|integration|system|calendar|tracking|dashboard|support|search|catalogue|catalog|checkout|cart|booking|payments?|notifications?|management|filter|authentication|accounts?|buttons?|gallery)|contact form|payment gateway|work on mobile|mobile[- ]friendly|responsive|blog|gallery|checkout|login|log in|sign[- ]?up|search|shopping cart|file upload|push notifications|product listing|admin panel|shopping basket|multilingual|live chat|appointment scheduling|online ordering|export to PDF|PDF export|CSV export|filtering|payments?|booking|chatbot|analytics|SEO|dark mode|inventory|newsletter|wishlist|dashboard|WhatsApp|Stripe|PayPal|Razorpay|UPI|maps?|reviews?|testimonials?|API)\b/i,
  /\b(?:asap|soon|urgently?|quickly|fast turnaround|deadline|next (?:week|month)|(?:mon|tues|wednes|thurs|fri|satur|sun)day|(?:in|within) \d+ (?:days?|weeks?|months?)|\d{4}-\d\d?-\d\d?|\d{1,2}[\/-]\d{1,2}[\/-]\d{2,4}|(?:\d{1,2}(?:st|nd|rd|th)?\s+)?(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:\s+\d{1,2})?(?:,? \d{4})?)\b/i,
  /\b(?:we|i|you|client|team|designer|customer|owner|agency|vendor|developer|[A-Z][a-z]+)\b(?:['’]ll| will| can| shall| to| must)?\s+(?:supply|send|provide|write|deliver|prepare|create|handle|supplies|provides?)\b[^.;!?\n]{0,70}\b(?:content|copy|text|assets|images|photos|pictures|logo|menu|descriptions|graphics|videos?)\b|\b(?:content owner|(?:content|images|copy|photos) (?:provided|supplied) by)\s*:?\s*\w+/i,
  /\b(?:accepted (?:if|when)|acceptance criteria|done when|sign[- ]?off (?:when|if)|complete when|must pass|ready when|approved when|passes all)\b[^.;!?\n]*/i,
@@ -43,7 +43,7 @@ function examine(src){
   const row=rows[id];
   if(!row.hits.some(x=>x.start===start&&x.quote===quote))row.hits.push({quote,start,why})
  };
- for(const m of src.matchAll(/[^;!?\n.]+(?:\.[0-9]+)*/g)){
+ for(const m of src.matchAll(/(?:[^;!?\n.]|(?<=Rs)\.(?=\s*\d)|\.(?=\d))+/gi)){
   const line=m[0],offset=m.index;
   const caution=/\b(?:no|not|without|never|except|avoid|exclude|don't|don’t|won't|cannot|instead of|remove)\b/i.test(line)?'Check exclusion':/\b(?:maybe|possibly|ideally|optional|if|could|might|perhaps|or|probably|roughly|around|approximately|about|preferably|may need|can we)\b/i.test(line)||src[offset+line.length]==='?'?'Conditional wording':'';
   patterns.forEach((re,id)=>{
@@ -54,13 +54,20 @@ function examine(src){
     if(id===1&&/^(?:a|the|and|with|for|or|no|include|need|want|add|an|online) /i.test(quote)){const k=quote.indexOf(' ')+1;quote=quote.slice(k);start+=k}
     if(id===1&&/^\d+ pages?$/i.test(quote))continue;
     if(id===2&&/^\d{1,2}[/-]\d{1,2}[/-]/.test(quote))why='Check day and month order';
+    if(id===2&&/^(?:[a-z]+ +)?\d{4}$/i.test(quote))why='Specify a day';
+    if(id===2&&/^\d{4}-/.test(quote)){
+      const [year,month,day]=quote.split('-').map(Number);
+      if(month<1||month>12||day<1||day>new Date(year,month,0).getDate())why='Check calendar date'
+    }
     if(id===2&&!/\d{4}/.test(quote))why='Confirm exact date';
     if(id===2&&/^deadline$/i.test(quote)&&/\d{4}/.test(line))continue;
     if(id===2&&/^may$/i.test(quote)&&!/[0-9]/.test(line))continue;
-    if(id===5&&/^budget$/i.test(quote)&&/[₹$€£]|inr|usd|rupees|dollars|gbp|eur/i.test(line))continue;
+    if(id===5&&/(?:\d\s*[-–]\s*\d|\d\s*to\s*\d)/i.test(line)&&!/\d{4}-\d/.test(line)){why='Check possible range';start=offset+line.search(/\S/);quote=line.trim()}
+    if(id===5&&/^budget$/i.test(quote)&&/[₹$€£]|inr|usd|rs\.|rupees|dollars|gbp|eur/i.test(line))continue;
     if(id===5&&!/\d/.test(quote))why='Confirm amount and currency';
     if(id===6&&/^hosting$/i.test(quote))why='Confirm hosting choice';
     if(id===7)why='Subjective wording';
+    if(id===8&&patterns[1].test(line)&&/^no/i.test(quote))continue;
     if(id===8&&/^no\b/i.test(quote))why='Check exclusion';
     if(id===4&&quote.split(/\s+/).length<4)why='Define a measurable test';
     if(why&&id!==7&&caution){start=offset+line.search(/\S/);quote=line.trim()}
@@ -73,7 +80,15 @@ function examine(src){
  }
  return rows
 }
-function stateOf(r){return r.na?'Excluded':r.note.trim()?'Reviewed':r.hits.some(x=>x.why)?'Unclear':r.hits.length?'Confirmed':'Missing'}
+const included=r=>r.hits.filter(h=>h.choice!=='omit');
+const needs=h=>h.choice==='ask'||(!h.choice&&!!h.why);
+function capture(rows,src,id,a,b){
+ if(!rows[id]||!Number.isInteger(a)||!Number.isInteger(b)||a<0||b>src.length||a>=b)return false;
+ const quote=src.slice(a,b).trim(),start=a+src.slice(a,b).indexOf(quote);
+ if(!quote||quote.length>300||rows[id].hits.some(h=>h.start===start&&h.quote===quote))return false;
+ rows[id].hits.push({quote,start,choice:'ask',why:'Selected by reviewer'});return true
+}
+function stateOf(r){return r.na?'Excluded':r.note.trim()?'Reviewed':included(r).some(needs)?'Unclear':included(r).some(h=>h.choice==='keep')?'Reviewed':included(r).length?'Confirmed':'Missing'}
 function measure(rows){
  let total=0,got=0;const critical=[];
  for(const r of rows)if(!r.na){total+=r.w;if(['Confirmed','Reviewed'].includes(stateOf(r)))got+=r.w;else if([0,2,4].includes(r.id))critical.push(r.name)}
@@ -82,65 +97,95 @@ function measure(rows){
 function outputs(src,rows){
  const facts=[],tasks=[],notes=[],pending=[],ask=[];
  for(const r of rows){
-  if(r.na||(!r.w&&!r.hits.length&&!r.note.trim()))continue;
+  if(r.na||(!r.w&&!included(r).length&&!r.note.trim()))continue;
   if(r.note.trim()){notes.push(r.name+' — '+r.note.trim());if(r.id<2||r.id===9)tasks.push('[ ] '+r.note.trim()+' (reviewer)');continue}
-  const clear=distinct(r.hits.filter(x=>!x.why).map(x=>x.quote));
+  const clear=distinct(included(r).filter(x=>!needs(x)&&x.choice!=='keep').map(x=>x.quote));
+  for(const h of included(r).filter(h=>h.choice==='keep')){notes.push(r.name+' — '+h.quote);if(r.id<2||r.id===9)tasks.push('[ ] '+h.quote+' (reviewer)')}
   if(clear.length){facts.push(r.name+' — '+clear.join(' • '));if(r.id<2||r.id===9)tasks.push(...clear.map(t=>'[ ] '+t))}
   if(['Unclear','Missing'].includes(stateOf(r))){
    pending.push(r.name+' — To be confirmed');
-   ask.push({id:r.id,text:(r.hits.some(x=>x.why)?'Regarding “'+r.hits.find(x=>x.why).quote+'” — ':'')+r.q})
+   ask.push({id:r.id,text:(included(r).some(needs)?'Regarding “'+distinct(included(r).filter(needs).map(h=>h.quote)).join('” and “')+'” — ':'')+r.q})
   }
  }
  ask.sort((a,b)=>[0,2,4,3,1,5,6,7,8,9].indexOf(a.id)-[0,2,4,3,1,5,6,7,8,9].indexOf(b.id));
  return {brief:['PROJECT BRIEF','Client request',src,'Confirmed evidence',facts.join('\n')||'No clear matches yet.',...(notes.length?['Reviewer clarifications',notes.join('\n')]:[]),...(pending.length?['Open decisions',pending.join('\n')]:[])].join('\n\n'),check:distinct(tasks).join('\n')||'No confirmed deliverables yet.',questions:ask.map((x,i)=>(i+1)+'. '+x.text).join('\n\n')||'No open checklist questions.',ask}
 }
-if(typeof module!=='undefined')module.exports={examine,measure,outputs,stateOf}
+if(typeof module!=='undefined')module.exports={capture,examine,measure,outputs,stateOf}
 </script><script>const $=s=>document.querySelector(s),el=id=>document.getElementById(id),safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const examples=['Build a modern website for my bakery with a menu page and contact form. It should work on mobile. I need it ASAP.','Build a three-page website with a contact form and a gallery. Deliver by 15 March 2027. We will provide all photos and text. Budget ₹45,000. Deploy on Netlify. Accepted when the form sends an email and the gallery loads on mobile.','Create an online store with a shopping cart and payment gateway. Deliver by 20 May 2027. Launch on 28 May 2027. Maybe add login. No newsletter. Keep the design simple.'];
 const source=el('source'),box=el('view'),tabs={review:'Evidence',brief:'Brief',check:'Checklist',questions:'Questions'};
 let src='',rows=[],tab='review',draft={},stale={},timer,showAll=false;
 function toast(s){el('toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>el('toast').textContent='',3200)}
-const dirty=()=>Object.keys(draft).length||rows.some(r=>r.note||r.na);
+const dirty=()=>Object.keys(draft).length||rows.some(r=>r.note||r.na||r.hits.some(h=>h.choice));
 function refresh(){
  el('length').textContent=source.value.length+' / 8,000';
  const changed=source.value!==src;
  el('dirty').textContent=changed?'Reanalyse to review this message. Previous results are hidden.':'';
- el('results').hidden=el('score').hidden=changed;
- el('run').disabled=!source.value.trim()
+ el('results').hidden=el('score').hidden=changed||!src;
+ el("tagger").hidden=changed||!src;el('run').disabled=!source.value.trim()
 }
 function start(s){
  if(dirty()&&!confirm('Replace this review and its edits? Download first if you need a copy.'))return;
- src=source.value=s;rows=examine(src);draft={};stale={};tab='review';showAll=false;refresh();draw()
+ filter='All';src=source.value=s;rows=examine(src);draft={};stale={};tab='review';showAll=false;refresh();draw()
+}
+let filter='All';
+function invalidate(){
+ for(const key of Object.keys(draft))stale[key]=true;
+ draw()
 }
 function score(){
- const {score,got,total,critical}=measure(rows);
- el('score').innerHTML=`<div class="spread"><div><div class="label">BriefScore</div><strong>${score??'—'}</strong> / 100<p>${got} of ${total} applicable points</p></div><svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="46" fill="none" stroke="#42655a" stroke-width="10"/><circle cx="55" cy="55" r="46" fill="none" stroke="#d7fa8a" stroke-width="10" pathLength="100" stroke-dasharray="${score||0} 100" transform="rotate(-90 55 55)" stroke-linecap="round"/><path d="M39 55l11 11 22-25" stroke="#fff" stroke-width="4" fill="none"/></svg></div><div class="sub">${critical.length?'Resolve first · '+critical.join(', '):total?'Review with your client before sign-off.':'No applicable weighted fields.'}</div><details><summary style="color:white">How this score works</summary><small>Confirmed and reviewer-resolved fields earn full weight. Excluded fields leave the denominator. Design, project type and other constraints are advisory.</small>${rows.filter(r=>r.w).map(r=>'<div class="spread"><small>'+r.name+'</small><small>'+stateOf(r)+' · '+r.w+' pts</small></div>').join('')}</details>`
+ const m=measure(rows),used=rows.filter(r=>r.w&&!r.na),resolved=r=>['Confirmed','Reviewed'].includes(stateOf(r)),count=used.filter(resolved).length;
+ const idx=examples.indexOf(src);
+ el('sourceTitle').textContent=idx<0?'Client request':['Sample · Bakery','Sample · Clear scope','Sample · Conflicting dates'][idx];
+ for(const t of document.querySelectorAll('[data-example]'))t.classList.toggle('chosen',Number(t.dataset.example)===idx);
+ el('score').innerHTML=`<div class="label">${idx>=0?'Sample request':'Client request'} · Coverage</div><h2>${used.length?count+' of '+used.length+' key fields resolved':'No weighted fields selected'}</h2>
+ <div class="segments">${used.map(r=>'<i class="'+(resolved(r)?'ok':'')+'" title="'+r.name+'"></i>').join('')}</div>
+ <p>${idx===0&&!dirty()?'This sample leaves key details out on purpose. Start with scope, deadline and acceptance.':m.critical.length?'Ask first about '+m.critical.join(', ').toLowerCase()+'.':'Check your findings with the client before sign-off.'}</p>
+ <button data-tab="questions" class="go">Review client questions →</button>
+ <details><summary>How coverage is calculated</summary><p>BriefScore · ${m.score===null?'N/A':m.score+'% coverage'} (${m.got} of ${m.total} weighted points). This measures how much the request specifies. It does not rate the quality of your work.</p><small>Confirmed and reviewed fields earn their weight. Excluded fields leave the total. Design, project type and constraints are advisory.</small>${rows.filter(r=>r.w).map(r=>'<div class="spread"><small>'+r.name+'</small><small>'+stateOf(r)+' · '+r.w+' pts</small></div>').join('')}</details>`
 }
 function draw(){
  score();el('nav').innerHTML=Object.entries(tabs).map(([k,v])=>`<button class="${tab===k?'active':''}" data-tab="${k}">${v}${stale[k]?' *':''}</button>`).join('');
  if(tab==='review'){
- const visible=rows.filter(r=>r.w||r.hits.length||r.note||r.na).sort((a,b)=>(b.id===9)-(a.id===9));
- box.innerHTML=`<div class="spread"><h2>EvidenceGuard</h2><button id="save">Download review ↓</button></div><p class="muted">Select a quote to locate it in the request. Check each match before sharing.</p>`+visible.map(r=>`<article class="block"><div class="spread"><h3>${r.name}</h3><span class="pill ${stateOf(r)}">${stateOf(r)}</span></div>
- ${r.hits.map((hit,i)=>`<button class="quote" data-quote="${r.id},${i}">“${safe(hit.quote)}” ↗</button>${hit.why?'<small>'+hit.why+'</small>':''}`).join('')||'<small>No matching evidence found.</small>'}
- ${r.note&&!r.na?'<p style="overflow-wrap:anywhere">Reviewer · '+safe(r.note)+'</p>':''}
+ const visible=rows.filter(r=>r.w||r.hits.length||r.note||r.na||r.hits.some(h=>h.choice)).sort((a,b)=>(b.id===9)-(a.id===9));
+ const matches=(r,f)=>f==='All'||(f==='Resolved'?['Confirmed','Reviewed','Excluded'].includes(stateOf(r)):stateOf(r)===f);
+ const list=visible.filter(r=>matches(r,filter));
+ box.innerHTML=`<div class="spread"><h2>Evidence review</h2><button id="save">Download review ↓</button></div><p class="muted">Click a quote to find its source. Correct a match using the menu beside it.</p>
+ <div class="row filters">${['All','Unclear','Missing','Resolved'].map(f=>`<button class="${f===filter?'active':''}" data-filter="${f}">${f} · ${visible.filter(r=>matches(r,f)).length}</button>`).join('')}</div>
+ ${list.length?'':'<p>Nothing in this view. Choose All for the full review.</p>'}`+list.map(r=>`<article class="block"><div class="spread"><h3>${r.name}</h3><span class="pill ${stateOf(r)}">${stateOf(r)}</span></div>
+ ${r.hits.map((hit,i)=>`<div class="hit"><button class="quote" data-quote="${r.id},${i}">“${safe(hit.quote)}” ↗</button><select aria-label="Review ${r.name} match ${i+1}" data-match="${r.id},${i}" ${r.na||r.note?'disabled':''}>${Object.entries({'':hit.why?'Unclear':'Confirmed',keep:'Verify',ask:'Ask client',omit:'Ignore'}).map(([k,v])=>'<option value="'+k+'" '+((hit.choice||'')===k?'selected':'')+'>'+v+'</option>').join('')}</select></div><small>${hit.choice?({keep:'Verified by reviewer',omit:'Ignored by reviewer',ask:'Needs client input'})[hit.choice]:hit.why}</small>`).join('')||'<small>No matching evidence found.</small>'}
+ ${r.note&&!r.na?'<p style="overflow-wrap:anywhere">Reviewer override · '+safe(r.note)+'</p>':''}
  ${!r.na&&['Unclear','Missing'].includes(stateOf(r))?'<p class="muted">'+r.q+'</p>':''}
- <details><summary>Review decision</summary><label>Reviewer clarification<input type="text" placeholder="Enter an agreed correction" id="note${r.id}" maxlength="500" value="${safe(r.note)}"></label><label><input type="checkbox" id="na${r.id}" ${r.na?'checked':''}> Not applicable</label><button class="go" data-update="${r.id}">Apply decision</button></details></article>`).join('');
+ <details><summary>Review decision</summary><label>Replace this field with a reviewer clarification<input type="text" placeholder="Enter the agreed wording" id="note${r.id}" maxlength="500" value="${safe(r.note)}"></label><label><input type="checkbox" id="na${r.id}" ${r.na?'checked':''}> Not applicable</label><button class="go" data-update="${r.id}">Apply decision</button></details></article>`).join('');
  return
  }
  const out=outputs(src,rows),value=draft[tab]??out[tab];
  box.innerHTML=`<div class="spread"><h2>${tab==='questions'?'QuestionIQ':tab==='check'?'Deliverables':'Project brief'}</h2><button class="go" id="copy">Copy ${tabs[tab].toLowerCase()}</button></div>
  ${stale[tab]?'<div class="warn">Evidence changed. Your edits are preserved. Regenerate to use the new evidence.</div>':''}
  ${tab==='questions'&&draft[tab]===undefined&&!showAll&&out.ask.length?'<p class="muted">Highest priority first · '+out.ask.length+' open</p>'+out.ask.slice(0,5).map((q,i)=>'<div class="ask"><b>0'+(i+1)+'</b>'+safe(q.text)+'</div>').join('')+'<button class="split" id="all">Edit all '+out.ask.length+' questions</button>':'<label>Editable draft · changes stay in this tab</label><textarea aria-label="Editable draft" id="writing">'+safe(value)+'</textarea>'}
- <div class="spread"><button id="save">Download review ↓</button><button id="regen">Regenerate</button></div><small class="split">Copy includes the full current '+tabs[tab].toLowerCase()+'. Only the evidence review changes BriefScore.</small>`
+ <div class="row actions"><button id="print">Print / Save PDF</button><button id="save">Download review ↓</button><button id="regen">Regenerate</button></div><small class="split">Copy includes the full current '+tabs[tab].toLowerCase()+'. Only the evidence review changes BriefScore.</small>`
 }
 document.addEventListener('click',async e=>{
  const t=e.target.closest('button');if(!t)return;const d=t.dataset;
- if(d.example!==undefined){if(source.value!==src&&!confirm('Replace your unanalysed text?'))return;start(examples[+d.example])}
- if(t.id==='run'&&source.value.trim()){start(source.value);if(innerWidth<=820&&!el('results').hidden)el('results').scrollIntoView()}
- if(t.id==='reset'){if(confirm('Clear this request and all edits?')){src=source.value='';rows=[];draft={};refresh();el('results').hidden=el('score').hidden=true;source.focus()}}
+ if(d.example!==undefined){if(source.value!==src&&source.value.trim()&&!confirm('Replace your unanalysed text?'))return;start(examples[+d.example])}
+ if(t.id==='run'&&source.value.trim()){if(source.value!==src)start(source.value);else{tab='review';filter='All';draw()}if(innerWidth<=820&&!el('results').hidden)el('results').scrollIntoView()}
+ if(t.id==='reset'){if(confirm('Clear this request and all edits?')){src=source.value='';rows=[];draft={};refresh();el('results').hidden=el('score').hidden=el('tagger').hidden=true;source.focus()}}
  if(t.id==='guide')$('dialog').showModal();
  if(t.id==='mask'){source.value=source.value.replace(/[\w.+-]+@[\w.-]+\.\w+/g,'[email]').replace(/(?:\+?\d[ ()-]*){10,15}/g,'[phone] ');refresh();toast('Check the masked text before analysis.')}
- if(d.tab){tab=d.tab;draw()}
+ if(d.filter){filter=d.filter;draw()}
+ if(d.tab){tab=d.tab;draw();if(innerWidth<=820)el('results').scrollIntoView()}
+ if(t.id==='tag'){
+ const r=rows[+el('category').value];
+ if(r.na||r.note)return toast('Clear the field override or exclusion first.');
+ if(!capture(rows,src,r.id,source.selectionStart,source.selectionEnd))return toast('Select a new phrase of 1–300 characters in the request first.');
+ tab='review';filter='All';invalidate();toast('Added for review. Select Verify to confirm the quote.')
+ }
+ if(t.id==='print'){
+ if(Object.keys(stale).length&&!confirm('Some manual drafts predate the latest evidence. Print them as edited?'))return;
+ const answers=outputs(src,rows);
+ el('paper').innerHTML='<h1>BriefReady · Project review</h1>'+['brief','check','questions'].map(k=>'<h2>'+tabs[k]+(stale[k]?' · earlier edit':'')+'</h2>'+safe(draft[k]??answers[k])).join('');
+ window.print();el('paper').textContent=''
+ }
  if(d.quote){const [id,i]=d.quote.split(','),h=rows[id].hits[i];source.focus();source.setSelectionRange(h.start,h.start+h.quote.length);source.scrollIntoView({block:'center'})}
  if(d.update){const r=rows[d.update];r.note=el('note'+r.id).value.trim();r.na=el('na'+r.id).checked;Object.keys(draft).forEach(k=>stale[k]=true);draw();toast('Review updated')}
  if(t.id==='all'){showAll=true;draw()}
@@ -148,10 +193,12 @@ document.addEventListener('click',async e=>{
  if(t.id==='copy'){try{await navigator.clipboard.writeText(draft[tab]??outputs(src,rows)[tab]);toast('Copied')}catch{showAll=true;draw();el('writing').select();toast('Selection ready. Use Ctrl+C or ⌘C.')}}
  if(t.id==='save'){
  const out=outputs(src,rows);
- const doc=['BRIEFREADY • '+(measure(rows).score??'—')+'/100',...['brief','check','questions'].map(k=>tabs[k].toUpperCase()+(stale[k]?' — edited before latest review':'')+'\n'+(draft[k]??out[k])),'EVIDENCE',...rows.filter(r=>r.w||r.hits.length).map(r=>r.name+' / '+stateOf(r)+'\n'+r.hits.map(h=>'“'+h.quote+'” '+h.why).join('\n')+(r.note?'\nReviewer: '+r.note:''))].join('\n\n');
+ const doc=['BRIEFREADY • CLIENT REQUEST COVERAGE '+(measure(rows).score??'—')+'%',...['brief','check','questions'].map(k=>tabs[k].toUpperCase()+(stale[k]?' — edited before latest review':'')+'\n'+(draft[k]??out[k])),'EVIDENCE',...rows.filter(r=>r.w||r.hits.length).map(r=>r.name+' / '+stateOf(r)+'\n'+r.hits.map(h=>'“'+h.quote+'” '+(h.choice||h.why)).join('\n')+(r.note?'\nReviewer: '+r.note:''))].join('\n\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([doc],{type:'text/plain;charset=utf-8'}));a.download='BriefReady-review.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
  }
 });
-source.oninput=refresh;box.oninput=e=>{if(e.target.id==='writing')draft[tab]=e.target.value};
+el('category').innerHTML=fields.map(([name],i)=>'<option value="'+i+'">'+name+'</option>').join('');
+ box.onchange=e=>{if(e.target.dataset.match){const [id,i]=e.target.dataset.match.split(',');rows[id].hits[i].choice=e.target.value;invalidate();toast('Evidence and outputs updated')}};
+ source.oninput=refresh;box.oninput=e=>{if(e.target.id==='writing')draft[tab]=e.target.value};
 start(examples[0]);
 </script></html>

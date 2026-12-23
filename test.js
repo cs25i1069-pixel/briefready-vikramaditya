@@ -17,3 +17,16 @@ test('no division by zero',()=>{let r=examine('');r.forEach(x=>x.na=true);a.equa
 test('clarification separate',()=>{let r=examine(bakery);r[2].note='10 May';a.match(outputs(bakery,r).brief,/Reviewer clarifications\n\nDeadline — 10 May/);a.equal(measure(r).got,6)});
 test('unresolved questions ordered',()=>a.deepEqual(outputs(bakery,rows).ask.slice(0,3).map(x=>x.id),[0,2,4]));
 test('payment feature',()=>a.equal(examine('cart and payment gateway')[1].hits[0].quote,'payment gateway'));
+const {capture}=require('./engine');
+test('manual quote starts unresolved',()=>{const r=examine('  Neon  ');a.ok(capture(r,'  Neon  ',1,0,8));a.equal(r[1].hits[0].start,2);a.equal(stateOf(r[1]),'Unclear');a.doesNotMatch(outputs('',r).check,/Neon/)});
+test('reject duplicate evidence',()=>a.equal(capture(examine('login'),'login',1,0,5),false));
+test('reject invalid span',()=>a.equal(capture(examine('hi'),'hi',0,-1,4),false));
+test('ignored quote excluded',()=>{let r=examine('login and gallery');r[1].hits[0].choice='omit';a.doesNotMatch(outputs('',r).check,/login/)});
+test('verified quote attributed',()=>{let r=examine('login');r[1].hits[0].choice='keep';a.match(outputs('',r).check,/reviewer/);a.equal(stateOf(r[1]),'Reviewed')});
+test('ask removes a match from the checklist',()=>{let r=examine('login');r[1].hits[0].choice='ask';a.doesNotMatch(outputs('',r).check,/login/);a.match(outputs('',r).questions,/login/)});
+test('both dates included in question',()=>a.match(outputs('',examine('20 May 2027. 28 May 2027.')).questions,/20 May 2027.*28 May 2027/));
+test('invalid ISO date flagged',()=>a.equal(stateOf(examine('2027-02-30')[2]),'Unclear'));
+test('rupee prefix and digit grouping',()=>a.equal(examine('Budget Rs. 20,000.')[5].hits[0].quote,'Rs. 20,000'));
+test('feature and negation separated',()=>{const r=examine('Contact form. No login.');a.match(outputs('',r).check,/Contact form/);a.doesNotMatch(outputs('',r).check,/login/)});
+test('range reviewed',()=>a.equal(stateOf(examine('Budget $200-300')[5]),'Unclear'));
+test('month alone unresolved',()=>a.equal(stateOf(examine('March 2027')[2]),'Unclear'));
